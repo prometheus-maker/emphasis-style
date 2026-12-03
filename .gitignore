@@ -2,3 +2,20 @@ node_modules/
 build/
 main.js
 *.map
+
+# standard (projects restructure)
+dist/
+.env
+.env.*
+.dev.vars
+.wrangler/
+.shopify/
+.react-router/
+*.pem
+*.key
+secrets/
+.forge/
+*.log
+__pycache__/
+*.pyc
+node_modules
